@@ -11,7 +11,7 @@ Phrase choc : ...
 
 Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : les jeunes de 8 à 25 ans.
 
-Ce qui est important pour ce public : S'amuser, 
+Ce qui est important pour ce public : S'amuser, aller vite, être surpris, 
 
 ### La concurrence
 
@@ -120,8 +120,8 @@ Insérez l'image ici
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
+- Ce qui rend le projet innovant : Mêle une physique Jell-O à gameplay de course nerveux.
+- Ce qui le distingue de la concurrence : La physique, 
 - Pourquoi il pourrait attirer des contributeurs : ...
 
 ## 8. Sources et crédits
