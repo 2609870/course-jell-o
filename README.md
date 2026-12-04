@@ -17,8 +17,8 @@ Ce qui est important pour ce public : S'amuser, aller vite, être surpris,
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Mario Kart | ... | ... | ... |
-| F-Zero | ... | ... | ... |
+| Mario Kart | Personnages, items, circuits | ... | ... |
+| F-Zero | Physique, vitesse, univers, style | Gameplay pas très varié. | ... |
 
 ## 2. Le concept
 
