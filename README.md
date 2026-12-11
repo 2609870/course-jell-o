@@ -48,6 +48,8 @@ Ce qui est important pour ce public : S'amuser, aller vite, être surpris,
     - Phase 8 : Menu pause (transition : ...)
     - Phase 9 : Mode photo (transition : ...)
     - Phase 10 : Musée de trophées (transition : ...)
+    - Phase 11 : Combat d'arène (transition : ...)
+    - Phase 12 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
 - **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
 
