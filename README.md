@@ -45,6 +45,9 @@ Ce qui est important pour ce public : S'amuser, aller vite, être surpris,
     - Phase 4 : Éditeur de personnage (transition : ...)
     - Phase 6 : Cinématiques (transition : ...)
     - Phase 7 : Combat de boss (transition : ...)
+    - Phase 8 : Menu pause (transition : ...)
+    - Phase 9 : Mode photo (transition : ...)
+    - Phase 10 : Musée de trophées (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
 - **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
 
