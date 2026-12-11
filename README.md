@@ -11,14 +11,14 @@ Phrase choc : ...
 
 Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : les jeunes de 8 à 25 ans.
 
-Ce qui est important pour ce public : S'amuser, aller vite, être surpris, 
+Ce qui est important pour ce public : S'amuser, aller vite, être surpris.
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
 | Mario Kart | Personnages, items, circuits | ... | ... |
-| F-Zero | Physique, vitesse, univers, style | Gameplay pas très varié. | ... |
+| F-Zero | Physique, vitesse, univers, style | Gameplay pas très varié. | Style graphique cartoon et modes de jeu variés. |
 
 ## 2. Le concept
 
@@ -31,25 +31,23 @@ Ce qui est important pour ce public : S'amuser, aller vite, être surpris,
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : L'imprévisibilité.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Arriver dans les 3 premières places(victoire), sinon défaite.
-    - Mécanique cœur : ...
+    - Mécanique cœur : Alterner entre 2 touches pour faire gigoter les pattes du bonhomme en Jell-O.
     - Mécanique secondaire : ...
 - **La boucle et les phases de jeu** :
     - Boucle (action → rétroaction → récompense) : ...
     - Phase 1 : Écran titre (transition : ...)
     - Phase 2 : Course (transition : ...)
     - Phase 3 : Éditeur de circuit (transition : ...)
-    - Phase 4 : Éditeur de personnage (transition : ...)
+    - Phase 4 : Éditeur de personnage(changer son aspect et dessiner son visage) (transition : ...)
     - Phase 6 : Cinématiques (transition : ...)
     - Phase 7 : Combat de boss (transition : ...)
-    - Phase 8 : Menu pause (transition : ...)
-    - Phase 9 : Mode photo (transition : ...)
-    - Phase 10 : Musée de trophées (transition : ...)
-    - Phase 11 : Combat d'arène (transition : ...)
-    - Phase 12 : ... (transition : ...)
+    - Phase 8 : Mode photo (transition : ...)
+    - Phase 9 : Musée de trophées (transition : ...)
+    - Phase 10 : Combat d'arène (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
 - **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
 
@@ -82,17 +80,17 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Designer le personnage
+- Tâche : Designer les circuits
+- Tâche : Designer les mécaniques
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Programmer les mécaniques
+- Tâche : Créer les circuits
+- Tâche : Modéliser les assets
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
@@ -125,7 +123,7 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Vidéos sponsorisées sur des plateformes de contenus audiovisuels. (pourquoi elle rejoint le public cible : ...)
 
 ## 7. La conclusion
 
