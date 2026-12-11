@@ -39,8 +39,12 @@ Ce qui est important pour ce public : S'amuser, aller vite, être surpris,
     - Mécanique secondaire : ...
 - **La boucle et les phases de jeu** :
     - Boucle (action → rétroaction → récompense) : ...
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
+    - Phase 1 : Écran titre (transition : ...)
+    - Phase 2 : Course (transition : ...)
+    - Phase 3 : Éditeur de circuit (transition : ...)
+    - Phase 4 : Éditeur de personnage (transition : ...)
+    - Phase 6 : Cinématiques (transition : ...)
+    - Phase 7 : Combat de boss (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
 - **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
 
